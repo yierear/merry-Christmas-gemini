@@ -7,3 +7,8 @@
 1. make a fist
 2. Open your hands
 3. Sway left and right
+
+# Add memories
+
+1. Add any local image
+
