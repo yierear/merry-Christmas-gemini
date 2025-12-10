@@ -1,0 +1,7 @@
+{
+  "description": "Magical Christmas Tree by 粒粒姜",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Christmas Tree"
+}
